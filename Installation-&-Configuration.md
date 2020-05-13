@@ -13,9 +13,9 @@ Alternatively you can check this link out [Ways to host discord bot](https://www
 6. Install [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/#installation)
 
 **For ubuntu** - 
-`sudo apt install nodejs
-sudo apt install npm
-sudo npm install pm2@latest -g`
+`sudo apt install nodejs`
+`sudo apt install npm`
+`sudo npm install pm2@latest -g`
 
 
 7. `pm2 start Invitarr.py --interpreter python3`
