@@ -23,7 +23,7 @@ Make a Webhook in a discord channel. And copy the url. This is for logging purpo
 
 Follow the steps below to paste all of this into the bot. 
 
-# #Filling out settings in Invitarr.py 
+# Filling out settings in Invitarr.py 
 1. Paste the discord bot token into ''. Example: `Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
 2. Paste in the role id. Since this is an Int do not use ''.  Example: `roleID = XXXXXXXXXXXXXXX`
 3. Enter your plex username into the Apostrophes ''. 
@@ -33,9 +33,10 @@ Follow the steps below to paste all of this into the bot.
 7. Lastly enter the discord webhook url into the Apostrophes ''. 
 
 Here is what mine looks like: 
+
 ![Settings](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss3.png)
 
-# #Steps: (Linux)
+# Steps: (Linux)
 1. Have Python and pip installed on your machine. 
 2. Simply clone my Repo -> `git clone https://github.com/Sleepingpirates/Invitarr.git`
 3. Run 'pip install requirements.txt' 
