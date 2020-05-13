@@ -29,6 +29,8 @@ Make a Webhook in a discord channel. And copy the url. This is for logging purpo
 Follow the steps below to paste all of this into the bot. 
 
 # Filling out settings in Invitarr.py 
+Read Prerequisites on how to get all of this. 
+
 1. Paste the discord bot token into ''. Example: `Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
 2. Paste in the role id. Since this is an Int do not use ''.  Example: `roleID = XXXXXXXXXXXXXXX`
 3. Enter your plex username into the Apostrophes ''. 
