@@ -16,6 +16,7 @@ Note: Bot only works when someone is given this role and won't message the user 
 2. Click on a user that has the role you want. 
 3. Right click on the role and select "Copy ID"
 
+![copyid](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss4.png)
 
 **Enter your plex username into the Apostrophes ''.** 
 
