@@ -5,9 +5,12 @@ This is obviously not the only way to get this running but it was what I used an
 Alternatively you can check this link out [Ways to host discord bot](https://www.writebots.com/discord-bot-hosting/#Self-Hosting).
 
 # Prerequisites:
-Have a discord bot token ready. -> Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get that. 
+1. Have a discord bot token ready. -> Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get that. 
+
 Note: When inviting the bot to your discord server make sure it has “Administrator” permission.
+
 Also while you are at it, lets grab the role id. This is the role that will trigger the bot to get the email from the user and invite the to Plex
+
 Note: Bot only works when someone is given this role and won't message the user if they already have this role. 
 1. Enable developer mode in your discord app
 2. Click on a user that has the role you want. 
@@ -16,7 +19,9 @@ Note: Bot only works when someone is given this role and won't message the user 
 Store the discord token and the role id. We will be using these later. 
  
 Plex stuff: 
+
 Go to your plex settings -> your server settings -> general -> Friendly name. Copy that. We need it exactly how it is. 
+
 Do the same for the names of the libraries you want that user to have access to. By clicking manage library -> edit -> and copying the name. 
 
 Make a Webhook in a discord channel. And copy the url. This is for logging purposes. The bot will send a message here with the email address that gets added to plex.   
