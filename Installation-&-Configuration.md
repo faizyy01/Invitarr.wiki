@@ -47,4 +47,4 @@ Here is what mine looks like:
 8. Lastly you can refer to this [Link](https://pm2.keymetrics.io/docs/usage/quick-start/#installation) to setup auto restart, etc...
 9. Enjoy! 
 
-For Other Os's refer to this [Ways to host discord bot](https://www.writebots.com/discord-bot-hosting/#Self-Hosting).
+For other Os's refer to [this](https://www.writebots.com/discord-bot-hosting/#Self-Hosting).
