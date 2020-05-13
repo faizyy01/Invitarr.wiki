@@ -33,7 +33,7 @@ Follow the steps below to paste all of this into the bot.
 7. Lastly enter the discord webhook url into the Apostrophes ''. 
 
 Here is what mine looks like: 
-[settings image](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss3.png)
+![Settings](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss3.png)
 
 # #Steps: (Linux)
 1. Have Python and pip installed on your machine. 
