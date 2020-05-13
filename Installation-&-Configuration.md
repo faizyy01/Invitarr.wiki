@@ -1,9 +1,3 @@
-# Intro:
-These steps will show you how to host this bot on your plex server. 
-We will be using [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/) to keep the bot running. 
-This is obviously not the only way to get this running but it was what I used and found the easiest.
-Alternatively you can check this link out. [Ways to host discord bot](https://www.writebots.com/discord-bot-hosting/#Self-Hosting)
-
 # Prerequisites:
 Have a discord bot token ready. -> Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get that. 
 Note: When inviting the bot to your discord server make sure it has “Administrator” permission.
