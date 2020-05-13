@@ -55,7 +55,7 @@ Here is what my settings look like:
 
 ![Settings](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss3.png)
 
-# Steps: (Linux)
+# Installation: (Linux)
 1. Have Python and pip installed on your machine. 
 2. Simply clone my Repo -> `git clone https://github.com/Sleepingpirates/Invitarr.git`
 3. Run 'sudo pip install requirements.txt' 
