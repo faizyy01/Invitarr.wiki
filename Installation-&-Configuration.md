@@ -34,19 +34,19 @@ This is just your plex username.
 This is just your plex passowrd.
 
 
-**Enter your plex server name into the Apostrophes ''. **
+**Enter your plex server name into the Apostrophes ''.**
 
 
 Go to your plex settings -> your server settings -> general -> Friendly name. Copy and paste it here. 
 
 
-**Enter your plex libraries into the python list. **
+**Enter your plex libraries into the python list.**
 Example: `["in here","in here","in here"]`
 
 Do the same as step 5 but for the names of the libraries you want that user to have access to. By clicking manage library -> edit -> and copying the name. 
 
 
-**Lastly enter the discord webhook url into the Apostrophes ''. **
+**Lastly enter the discord webhook url into the Apostrophes ''.**
 
 Make a Webhook in a discord channel. And copy the url. This is for logging purposes. The bot will send a message here with the email address that gets added to plex.
 
