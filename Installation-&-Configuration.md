@@ -7,7 +7,7 @@ Alternatively you can check this link out [Ways to host discord bot](https://www
 
 # Filling out settings in Invitarr.py 
 
-### 1. Paste the discord bot token into ''. 
+1. Paste the discord bot token into ''. 
 Example: `Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
 
 Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get that. 
