@@ -44,7 +44,7 @@ Here is what mine looks like:
 5. Save the file and just try running it with python to make sure everything works. `python Invitarr.py`
 6. Install [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/#installation)
 7. `pm2 start Invitarr.py`
-8. Lastly you can refer to this [Link](https://pm2.keymetrics.io/docs/usage/quick-start/#installation) to setup auto restart, etc...
+8. Lastly you can refer to this [Link](https://www.writebots.com/discord-bot-hosting/#Continuing_the_Process_Installing_a_Process_Manager) for even more detailed steps.
 9. Enjoy! 
 
 For other Os's refer to [this](https://www.writebots.com/discord-bot-hosting/#Self-Hosting).
