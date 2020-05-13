@@ -12,7 +12,7 @@ Alternatively you can check this link out [Ways to host discord bot](https://www
 5. Save the file and just try running it with python to make sure everything works. `python3 Invitarr.py`
 6. Install [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/#installation)
 
-For ubuntu- 
+ Use this to install PM2 on Ubuntu- 
 
 `sudo apt install nodejs`
 
