@@ -12,7 +12,7 @@ Note: When inviting the bot to your discord server make sure it has “Administr
 Also while you are at it, lets grab the role id. This is the role that will trigger the bot to get the email from the user and invite the to Plex
 
 Note: Bot only works when someone is given this role and won't message the user if they already have this role. 
-1. Enable developer mode in your discord app
+1. Enable developer mode in your discord app (Discord settings -> Appearance -> Enable developer mode)
 2. Click on a user that has the role you want. 
 3. Right click on the role and select "Copy ID"
 
