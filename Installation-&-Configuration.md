@@ -2,12 +2,12 @@
 I will be going over how to setup this bot on your plex server. 
 We will be using [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/) to keep the bot running. 
 This is obviously not the only way to get this running but it was what I used and found the easiest.
-Alternatively you can check this link out. [Ways to host discord bot](https://www.writebots.com/discord-bot-hosting/#Self-Hosting)
+Alternatively you can check this link out [Ways to host discord bot](https://www.writebots.com/discord-bot-hosting/#Self-Hosting).
 
 # Prerequisites:
 Have a discord bot token ready. -> Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get that. 
 Note: When inviting the bot to your discord server make sure it has “Administrator” permission.
-Also while you are at it, lets grab the role id. This is the role that will trigger the bot to get the email from the user and invite the to plex
+Also while you are at it, lets grab the role id. This is the role that will trigger the bot to get the email from the user and invite the to Plex
 Note: Bot only works when someone is given this role and won't message the user if they already have this role. 
 1. Enable developer mode in your discord app
 2. Click on a user that has the role you want. 
