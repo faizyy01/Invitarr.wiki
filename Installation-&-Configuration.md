@@ -31,12 +31,15 @@ Follow the steps below to paste all of this into the bot.
 # Filling out settings in Invitarr.py 
 Read Prerequisites on how to get all of this. 
 
-1. Paste the discord bot token into ''. Example: `Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
-2. Paste in the role id. Since this is an Int do not use ''.  Example: `roleID = XXXXXXXXXXXXXXX`
+1. Paste the discord bot token into ''. Example: 
+`Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
+2. Paste in the role id. Since this is an Int do not use ''.  
+Example: `roleID = XXXXXXXXXXXXXXX`
 3. Enter your plex username into the Apostrophes ''. 
 4. Enter your plex Password into the Apostrophes ''.
 5. Enter your plex server name into the Apostrophes ''. 
-6. Enter your plex libraries into the python list. `["in here","in here","in here"]`
+6. Enter your plex libraries into the python list. 
+`["in here","in here","in here"]`
 7. Lastly enter the discord webhook url into the Apostrophes ''. 
 
 Here is what mine looks like: 
