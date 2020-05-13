@@ -29,24 +29,24 @@ Note: Bot only works when someone is given this role and won't message the user 
 This is just your plex username.
 
 
-4. Enter your plex Password into the Apostrophes ''.
+**Enter your plex Password into the Apostrophes ''.**
 
 This is just your plex passowrd.
 
 
-5. Enter your plex server name into the Apostrophes ''. 
+**Enter your plex server name into the Apostrophes ''. **
 
 
 Go to your plex settings -> your server settings -> general -> Friendly name. Copy and paste it here. 
 
 
-6. Enter your plex libraries into the python list. 
+**Enter your plex libraries into the python list. **
 Example: `["in here","in here","in here"]`
 
 Do the same as step 5 but for the names of the libraries you want that user to have access to. By clicking manage library -> edit -> and copying the name. 
 
 
-7. Lastly enter the discord webhook url into the Apostrophes ''. 
+**Lastly enter the discord webhook url into the Apostrophes ''. **
 
 Make a Webhook in a discord channel. And copy the url. This is for logging purposes. The bot will send a message here with the email address that gets added to plex.
 
