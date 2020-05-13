@@ -51,7 +51,7 @@ Do the same as step 5 but for the names of the libraries you want that user to h
 Make a Webhook in a discord channel. And copy the url. This is for logging purposes. The bot will send a message here with the email address that gets added to plex.
 
 
-Here is what my settings look like: 
+### **Here is what my settings look like:**
 
 ![Settings](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss3.png)
 
