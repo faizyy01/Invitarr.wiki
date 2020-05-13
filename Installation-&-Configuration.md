@@ -8,7 +8,7 @@ Alternatively you can check this link out [Ways to host discord bot](https://www
 1. Have Python and pip installed on your machine. 
 2. Simply clone my Repo -> `git clone https://github.com/Sleepingpirates/Invitarr.git`
 3. Run 'sudo pip install requirements.txt' 
-4. Open up Invitarr.py and start filling out everything under '#settings'.
+4. Open up Invitarr.py and start filling out everything under '#settings'. [Check here for a more detailed guide](https://github.com/Sleepingpirates/Invitarr/wiki/Filling-out-settings)
 5. Save the file and just try running it with python to make sure everything works. `python Invitarr.py`
 6. Install [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/#installation)
 7. `pm2 start Invitarr.py`
