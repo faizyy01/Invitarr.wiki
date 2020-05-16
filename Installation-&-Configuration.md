@@ -23,6 +23,7 @@ Alternatively you can check this link out [Ways to host discord bot](https://www
 
 7. `pm2 start Invitarr.py --interpreter python3`
 8. `pm2 save`
+
 9.. Lastly you can refer to this [Link](https://www.writebots.com/discord-bot-hosting/#Continuing_the_Process_Installing_a_Process_Manager) for even more detailed steps.
 10. Enjoy! 
 
