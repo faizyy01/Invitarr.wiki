@@ -40,9 +40,11 @@ Example: `["in here","in here","in here"]`
 Do the same as step 5 but for the names of the libraries you want that user to have access to. By clicking manage library -> edit -> and copying the name. 
 
 
-**Lastly enter the discord webhook url into the Apostrophes ''.**
+**Lastly copy ID of a channel.**
 
-Make a Webhook in a discord channel. And copy the url. This is for logging purposes. The bot will send a message here with the email address that gets added to plex.
+This is for logging purposes. The bot will send a message here with the email address that gets added to plex.
+
+You will also be able to use command `-plexadd email` in this channel to add emails manually.  
 
 
 ### **Here is what my settings look like:**
