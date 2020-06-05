@@ -9,4 +9,6 @@ Plex_LIBS=
 Webhookurl=
 ```
 
-2. `docker run --env-file bot.env -d piratify/invitarr:latest`
+2. `docker pull piratify/invitarr:latest`
+
+3. `docker run -d --restart unless-stopped --name invitarr --env-file bot.env -d piratify/invitarr:latest`
