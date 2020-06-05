@@ -6,7 +6,7 @@ roleid=
 PLEXPASS=
 PLEX_SERVER_NAME=
 Plex_LIBS=
-Webhookurl=
+channelid=
 ```
 
 2. `docker pull piratify/invitarr:latest`
