@@ -1,4 +1,4 @@
-1. Make a bot.env file 
+1. Make a ENV file (bot.env) 
 ```
 discord_bot_token=
 PLEXUSER=
