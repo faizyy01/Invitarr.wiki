@@ -1,12 +1,14 @@
 1. Make a ENV file (bot.env) 
+
 ```
-discord_bot_token=
 PLEXUSER=
-roleid=
 PLEXPASS=
 PLEX_SERVER_NAME=
 Plex_LIBS=
+discord_bot_token=
+roleid=
 channelid=
+autoremoveuser=True #Default is set to False. This enables database and auto-remove. 
 ```
 
 2. `docker pull piratify/invitarr:latest`
