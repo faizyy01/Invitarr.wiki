@@ -13,4 +13,4 @@ autoremoveuser=True #Default is set to False. This enables database and auto-rem
 
 2. `docker pull piratify/invitarr:latest`
 
-3. `docker run -d --restart unless-stopped --name invitarr --env-file bot.env piratify/invitarr:latest`
+3. `docker run -d --restart unless-stopped --name invitarr --env-file bot.env -v /path to config:/root/config piratify/invitarr:latest`
