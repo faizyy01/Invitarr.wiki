@@ -1,5 +1,11 @@
 # Filling out settings in Invitarr.py 
 
+
+**Enable Intents else bot will not Dm users after they get the role.**
+
+https://discordpy.readthedocs.io/en/latest/intents.html#privileged-intents
+
+
 **Paste the discord bot token into ''.** 
 Example: `Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
 
