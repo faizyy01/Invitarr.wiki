@@ -6,53 +6,45 @@
 https://discordpy.readthedocs.io/en/latest/intents.html#privileged-intents
 
 
-**Paste the discord bot token into ''.** 
+**Paste the discord bot token into bot.env.** 
 Example: `Discord_bot_token = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'`
 
-Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get that. 
+If you are using docker make sure to pass the token when running docker run. 
+
+`docker run -d --restart unless-stopped --name invitarr -v /path to config:/app/app/config -e "token=XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX" piratify/invitarr:latest`
+
+Follow this [guide](https://discordpy.readthedocs.io/en/latest/discord.html) on how to get the discord bot token. 
 Note: When inviting the bot to your discord server make sure it has “Administrator” permission.
 
+# Plex setup
 
-**Paste in the role id. Since this is an Int do not use ''.**  
-Example: `roleID = XXXXXXXXXXXXXXX`
+Once the bot has been started. 
+**Use command `.setupplex`** 
+
+The bot will dm you asking for your login details. 
+
+For plex username enter your plex username or plex login email. 
+For plex password enter your plex password 
+
+*For Plex server name enter the exact name of your server.*
+If you are not sure then Go to your plex settings -> your server settings -> general -> Friendly name. Copy and paste it here. 
+
+# Roles
+
+Once the bot has been started. 
+
+**Use command `.roleadd <@role>`** 
 
 This is the role that will trigger the bot to get the email from the user and invite them to Plex
-Note: Bot only works when someone is given this role and won't message the user if they already have this role. 
-1. Enable developer mode in your discord app (Discord settings -> Appearance -> Enable developer mode)
-2. Click on a user that has the role you want. 
-3. Right click on the role and select "Copy ID"
+Note: Auto Plex invite only works when someone is given this role and won't message the user if they already have this role. 
 
-![copyid](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss4.png)
+# Plex Libraries 
 
-**Enter your plex username into the Apostrophes ''.** 
+By default when a user is invited to plex they will have access to all Libraries. 
 
-This is just your plex username.
+To change this use command `.setuplibs'
 
+Make sure to type in a comma separated list. Remember this is case sensitive. 
 
-**Enter your plex Password into the Apostrophes ''.**
-
-This is just your plex passowrd.
-
-
-**Enter your plex server name into the Apostrophes ''.**
-
-
-Go to your plex settings -> your server settings -> general -> Friendly name. Copy and paste it here. 
-
-
-**Enter your plex libraries into the python list.**
-Example: `["in here","in here","in here"]`
-
-Do the same as step 5 but for the names of the libraries you want that user to have access to. By clicking manage library -> edit -> and copying the name. 
-
-
-**Lastly copy ID of a channel.**
-
-This is for logging purposes. The bot will send a message here with the email address that gets added to plex.
-
-You will also be able to use command `-plexadd email` in this channel to add emails manually.  
-
-
-### **Here is what my settings look like:**
-
-![Settings](https://github.com/Sleepingpirates/Invitarr/blob/master/Screenshots/ss3.png)
+Example: 
+`Movies, Tv Shows`
