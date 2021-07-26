@@ -44,7 +44,7 @@ By default when a user is invited to plex they will have access to all Libraries
 
 To change this use command `.setuplibs'
 
-Make sure to type in a comma separated list. Remember this is case sensitive. 
+Make sure to type in a comma separated list. Remember this is case sensitive. No spaces before or after comma
 
 Example: 
-`Movies, Tv Shows`
+`Movies,Tv Shows` 
